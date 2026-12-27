@@ -1,2 +1,36 @@
-# inoue-zouen-garden-calculators
-Japanese gardening &amp; landscaping calculators in tsubo, 20 kg bags, turf sheets, planting counts and pruning cost ranges (inoue-zouen.net)
+# 造園・園芸計算ツール — 日本の単位と相場で庭づくりを計算する
+
+[inoue-zouen.net](https://inoue-zouen.net/) の計算ツール群を案内するリポジトリです。㎡・坪・20kg袋・芝生枚数・本・株といった日本の流通単位に合わせて、庭の必要量と費用の目安をブラウザだけで算出します。会員登録やアプリ install は不要です。
+
+## なぜ日本向けの計算が必要か
+海外のガーデニング計算機はヤード・ポンドや海外規格を前提にしていることが多く、日本のホームセンターで手に入る「20kg袋」「1㎡あたり何枚」といった単位と直接突き合わせられません。当サイトでは、施工目安・メーカー公表値・自治体の緑化基準をもとに、身近な単位で結果を出します。
+
+## 8 つの入口と代表ツール
+| 領域 | 代表ページ | 何がわかるか |
+| --- | --- | --- |
+| 面積・寸法 | [複雑な形の庭の面積](https://inoue-zouen.net/calculators/area/garden-area-shapes/) | 台形・三角形・曲線を含む庭の実面積と坪換算 |
+| 土・砂利・資材 | [砂利の袋数計算](https://inoue-zouen.net/calculators/material/gravel-bags/) | 敷き厚と面積から 20kg 袋の必要数を算出 |
+| 芝生 | [芝生シートの枚数](https://inoue-zouen.net/calculators/lawn/lawn-sheets/) | 目地・余裕率を込めた枚数と貼付面積 |
+| 植栽 | [植え付け間隔と本数](https://inoue-zouen.net/calculators/planting/plant-spacing/) | 株間から収まる苗の本数を逆算 |
+| 剪定・費用 | [剪定費用の目安](https://inoue-zouen.net/calculators/cost/pruning-cost/) | 樹種・高さ別の低め／標準／高めの費用幅 |
+| 環境・CO2 | [樹木の CO2 吸収量](https://inoue-zouen.net/calculators/co2/tree-co2/) | 本数と樹齢から年間吸収量の概算を算出 |
+| 運営方針 | [このサイトについて](https://inoue-zouen.net/about/) | 計算根拠・信頼度等級・検証プロセスの公開 |
+| 全体 | [ホーム](https://inoue-zouen.net/) | 全 120 ページのツール一覧への入口 |
+
+## 数値の「信頼度 A／B／C」
+既定値の出典は強さに応じて 3 等級で明示しています。
+- **A**：公的機関・業界団体の基準値（法定計量単位など）
+- **B**：メーカーが自社製品について公表する規格値（袋容量・比重など）
+- **C**：公開相場と施工慣行から編集部がまとめた目安（剪定・伐採単価など）
+
+信頼度 C の費用は単一の正解を出しません。地域・時期・現場条件で差が出るため「低め・標準・高め」の幅で表示し、発注前の業者確認を前提としています。
+
+## 品質チェックの考え方
+- 計算エンジンの結果と記事内の数値を独立に複算し、桁・単位・換算方向の誤りを防いでいます。
+- ビルドごとに掲載中の外部リンクへアクセスして到達性を検査し、恒久的な 404 が見つかると公開を止めます。
+- 各ツールの最終更新日と構造化データ（JSON-LD の dateModified）を一致させています。
+
+## ライセンス・連絡先
+このリポジトリのテキストは [CC0-1.0](LICENSE) です。計算結果は目安であり、実際の数量・費用を保証するものではありません。誤りの指摘やご質問は [お問い合わせページ](https://inoue-zouen.net/contact/) または info@inoue-zouen.net まで。
+
+[全計算ツール一覧](https://inoue-zouen.net/calculators/) · [サイトマップ](https://inoue-zouen.net/sitemap.xml)
